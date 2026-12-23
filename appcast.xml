@@ -5,6 +5,14 @@
         <description>Updates for the Developer ID build.</description>
         <language>en</language>
         <item>
+            <title>0.11.19</title>
+            <pubDate>Wed, 23 Dec 2026 16:13:08 +0000</pubDate>
+            <sparkle:version>43</sparkle:version>
+            <sparkle:shortVersionString>0.11.19</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/2krc4v7hvb-lang/parlour-releases/releases/download/macos-0.11.19/Parlour-0.11.19.dmg" length="63258524" type="application/octet-stream" sparkle:edSignature="d2MDuFIzQNcZkoDm8T/ZYoGFx6xw8ZoSuPZ7xebCyUG+epCrw39wjeBNvhNMlG6ITDfgHbl9tcNeutMg336oAA==" />
+        </item>
+        <item>
             <title>0.11.18</title>
             <pubDate>Wed, 23 Dec 2026 05:35:28 +0000</pubDate>
             <sparkle:version>42</sparkle:version>
